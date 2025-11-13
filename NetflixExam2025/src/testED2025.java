@@ -4,6 +4,6 @@ public class testED2025 {
     }
 
     static String hellowWorld() {
-        return "Hellow World";
+        return "Hellow World <3";
     }
 }
